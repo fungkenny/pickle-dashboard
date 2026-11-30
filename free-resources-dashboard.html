@@ -267,7 +267,7 @@
         priority: "P1",
         status: "green",
         url: "https://aistudio.google.com/",
-        quota: "Gemini 4 Hydrogen / 3.8 Flash / 3.5 Flash-Lite / Gemma 4 免費 tokens ＋ Gemini Decision 1 每日 10,000 次",
+        quota: "Gemini 4 Hydrogen / 3.8 Flash / 3.5 Flash-Lite / Gemma 4 免費 tokens（注意 Antigravity 11/30 起 Free/Plus 僅保留 Gemini 4 Hydrogen）",
         reset: "每日重置",
         card: false,
         used: "0%",
@@ -288,13 +288,13 @@
       },
       {
         id: "opencode-zen",
-        name: "OpenCode Console / Zen (限時)",
+        name: "OpenCode Console / Zen (今日 11/30 止)",
         cat: "ai",
         priority: "P3",
         status: "gray",
         url: "https://opencode.ai/docs/models",
-        quota: "11/26 改版 12 款免費模型（新增 Seaglass Alpha Free 1M、移除 Tidepool）：含 hy4-flash-free（零保留）、DeepSeek V4.1 Flash Free 等，僅限 OpenCode 內調用（外接回傳 403）",
-        reset: "2026-11-30 止",
+        quota: "今日 11/30 最後：12 款免費模型（含 Seaglass Alpha Free 1M、hy4-flash-free、DeepSeek V4.1 Flash Free），僅限 OpenCode 內調用（外接回傳 403）",
+        reset: "今日 2026-11-30 止",
         card: false,
         used: "未領取",
         fallback: "寫 Code / 長文本限時主力；到期後轉 P4 CodeRouter 或 P5 Token Factory。"
@@ -417,6 +417,19 @@
         fallback: "中文與視覺理解免費備援。"
       },
       {
+        id: "inferbase",
+        name: "Inferbase AI Gateway (新收錄)",
+        cat: "ai",
+        priority: "P10",
+        status: "gray",
+        url: "https://inferbase.ai/",
+        quota: "免綁卡永久免費層：每月 5,000 次請求＋每日 100 次／$0.50 託管模型（44 款免費模型含 DeepSeek V4 Flash fp8，10 RPM，OpenAI 相容）",
+        reset: "每日 / 每月重置",
+        card: false,
+        used: "未領取",
+        fallback: "多模型路由＋免費託管推理備援；超額直接 402 拒絕唔會亂扣費。"
+      },
+      {
         id: "mistral-github-retired",
         name: "Mistral / GitHub Models / SambaNova",
         cat: "ai",
@@ -494,7 +507,7 @@
         reset: "每月重置",
         card: false,
         used: "未領取",
-        fallback: "輕量全端容器備援；留意 Fly.io 現已全面改為付費隨用隨付。"
+        fallback: "輕量全端容器備援；亦可考慮 Fly.io 新免費層。"
       },
       {
         id: "ade-cloud",
@@ -508,6 +521,19 @@
         card: false,
         used: "未領取",
         fallback: "背景長跑 AI Coding Agent 專用免費沙箱。"
+      },
+      {
+        id: "fly-io",
+        name: "Fly.io Free Plan (新推免費層)",
+        cat: "vps",
+        priority: "P7",
+        status: "gray",
+        url: "https://fly.io/",
+        quota: "新免費層：免卡 $1（7 日）；綁卡每月 $5 免費額度（＋$30 Sprites），最多 3 部 Machines、5GB Volume 及 1 個 Developer Postgres",
+        reset: "每月 1 號重置",
+        card: true,
+        used: "未領取",
+        fallback: "⚠ 注意：綁卡後超出 $5 會自動轉 Pay As You Go 並由第一仙計費；免卡版只限 7 日 $1。"
       },
 
       // GPU Compute
@@ -606,13 +632,13 @@
       },
       {
         id: "heygen-voice-turbo",
-        name: "HeyGen Voice Turbo Free (限時)",
+        name: "HeyGen Voice Turbo Free (今日 11/30 止)",
         cat: "tts",
         priority: "P3",
         status: "gray",
         url: "https://developers.heygen.com/docs/models/heygen-voice",
-        quota: "至 11/30 免費：heygen-voice-1-turbo-free 免費調用（30 RPM，支援公開聲線及 Instant 聲音複製；不支援粵語）",
-        reset: "2026-11-30 止",
+        quota: "今日 11/30 最後：heygen-voice-1-turbo-free 免費調用（30 RPM，支援公開聲線及 Instant 聲音複製；不支援粵語）",
+        reset: "今日 2026-11-30 止",
         card: false,
         used: "未領取",
         fallback: "英／國語高質免費 TTS 備援；粵語請留用 P1 Edge TTS 或 P4 Fish Audio。"
@@ -624,8 +650,8 @@
         priority: "P4",
         status: "gray",
         url: "https://fish.audio/",
-        quota: "註冊贈送免費額度＋每日簽到點數，極強 0-Shot 聲音複製（粵語極佳）；新帳號至 11/30 免費調用 s2.1-pro-free",
-        reset: "每日簽到 / 11-30 止",
+        quota: "網站免費層每月 8,000 credits＋API s2.1-pro-free 仍列 $0（公平使用限制），極強 0-Shot 粵語聲音複製；Drama 3 $10 優惠 12/01 08:00 UTC 止",
+        reset: "每月重置 / 公平使用",
         card: false,
         used: "未領取",
         fallback: "聲音複製與精品粵語首選；點數用完切換至 P5 ElevenLabs。"
@@ -694,6 +720,32 @@
         card: false,
         used: "未領取",
         fallback: "本地離線／無限制商用替代 ElevenLabs 首選。"
+      },
+      {
+        id: "gemini-38-flash-tts",
+        name: "Gemini 3.8 Flash TTS (新收錄)",
+        cat: "tts",
+        priority: "P10",
+        status: "green",
+        url: "https://aistudio.google.com/",
+        quota: "Gemini API 免費層可用 Gemini 3.8 Flash / Flash-Lite TTS：支援 130+ 語言、30 款錄音室聲線及雙人對話生成",
+        reset: "每日重置",
+        card: false,
+        used: "0%",
+        fallback: "Google AI Studio 即可免卡調用（聲音複製功能則須付費專案）。"
+      },
+      {
+        id: "speechify-simba",
+        name: "SpeechifyAI Simba (新收錄)",
+        cat: "tts",
+        priority: "P11",
+        status: "gray",
+        url: "https://speechify.ai/",
+        quota: "免卡永久免費層：每月 500,000 字元（Simba 3.0/3.2）或 333,000 字元（Simba 3.5，48 語言），支援串流、SSML 及商用授權",
+        reset: "每月重置",
+        card: false,
+        used: "未領取",
+        fallback: "少數免費層已包商用授權嘅高質 TTS；用盡即暫停唔會亂扣費。"
       },
 
       // Web / DB
