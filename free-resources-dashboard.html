@@ -275,16 +275,16 @@
       },
       {
         id: "groq-cloud",
-        name: "Groq Cloud",
+        name: "Groq Cloud (12/14 起縮額)",
         cat: "ai",
         priority: "P2",
-        status: "green",
+        status: "yellow",
         url: "https://console.groq.com/",
-        quota: "免費層 30 RPM / 1,000 RPD / 8K TPM / 200K TPD（支援 gpt-oss-120b, qwen3.8-27b）",
-        reset: "每日重置",
+        quota: "12/14 起大幅縮減：免費層由 30 RPM / 1,000 RPD 降至 10 RPM / 100 RPD（全機構共用，200K TPD / 8K TPM 不變；Whisper 減至 30m/hr、2h/日）",
+        reset: "每日 00:00 UTC",
         card: false,
         used: "0%",
-        fallback: "極速推理備援；用盡轉 P3 OpenCode Zen 或 P4 CodeRouter。"
+        fallback: "12/14 起每日限 100 次請求；建議搭配 P3 OpenCode / P4 BazaarLink / Vaaya 分流。"
       },
       {
         id: "opencode-zen",
@@ -428,6 +428,19 @@
         card: false,
         used: "未領取",
         fallback: "多模型路由＋免費託管推理備援；超額直接 402 拒絕唔會亂扣費。"
+      },
+      {
+        id: "vaaya-free",
+        name: "Vaaya Free LLM API (新)",
+        cat: "ai",
+        priority: "P13",
+        status: "gray",
+        url: "https://vaaya.ai/free-llm-api",
+        quota: "免卡（需連 ≥90 日 GitHub 帳戶）：每日 200,000 tokens / 30 RPM，支援 GPT-OSS 120B (131K)、DeepSeek V4 Flash (1M)、Gemma 4 26B (262K)、GPT-OSS 20B；承諾不用於訓練",
+        reset: "每日 02:30 HKT (IST 00:00)",
+        card: false,
+        used: "未領取",
+        fallback: "OpenAI 兼容（vaaya.ai/api/llm/v1）；接替 Groq 縮額後嘅免卡備援。"
       },
       {
         id: "mistral-github-retired",
