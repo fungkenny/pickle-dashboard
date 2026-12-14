@@ -275,16 +275,16 @@
       },
       {
         id: "groq-cloud",
-        name: "Groq Cloud (12/14 起縮額)",
+        name: "Groq Cloud (12/14 已縮額)",
         cat: "ai",
         priority: "P2",
         status: "yellow",
         url: "https://console.groq.com/",
-        quota: "12/14 起大幅縮減：免費層由 30 RPM / 1,000 RPD 降至 10 RPM / 100 RPD（全機構共用，200K TPD / 8K TPM 不變；Whisper 減至 30m/hr、2h/日）",
+        quota: "12/14 今日起正式縮減：免費層由 30 RPM / 1,000 RPD 降至 10 RPM / 100 RPD（全機構共用，200K TPD / 8K TPM 不變；Whisper 減至 30m/hr、2h/日）",
         reset: "每日 00:00 UTC",
         card: false,
         used: "0%",
-        fallback: "12/14 起每日限 100 次請求；建議搭配 P3 OpenCode / P4 BazaarLink / Vaaya 分流。"
+        fallback: "12/14 起每日僅限 100 次請求；建議搭配 P3 OpenCode / P4 BazaarLink / Vaaya / OriginCoder 分流。"
       },
       {
         id: "opencode-zen",
@@ -314,16 +314,29 @@
       },
       {
         id: "packet-token-factory",
-        name: "packet.ai Token Factory (12/16 止)",
+        name: "packet.ai Token Factory (後天 12/16 止)",
         cat: "ai",
         priority: "P5",
         status: "yellow",
         url: "https://dash.packet.ai/serverless",
-        quota: "⚠️ 12/16 結束免費：DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5 1.5B Instruct 全 token $0 將於 2026-12-16 屆滿並轉為按 token 計費",
+        quota: "⚠️ 12/16 結束免費：DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5 1.5B Instruct 全 token $0 將於後天 2026-12-16 屆滿並轉為按 token 計費",
         reset: "2026-12-16 免費結束",
         card: false,
         used: "未領取",
-        fallback: "免卡但僅剩 4 日（12/16 轉付費）；到期後改用 Vaaya / BazaarLink / OpenRouter。"
+        fallback: "免卡但僅剩 2 日（12/16 轉付費）；到期後改用 OriginCoder / Vaaya / BazaarLink。"
+      },
+      {
+        id: "origincoder",
+        name: "OriginCoder (12/14 新)",
+        cat: "ai",
+        priority: "P5b",
+        status: "gray",
+        url: "https://origincoder.com/register",
+        quota: "免卡免簽到免預充：全球站註冊即享官方通道 deepseek-v4.1-flash 輸入與輸出 $0 全免，支援 OpenAI (/v1)、Claude (/v1/messages) 及 Gemini 三協議原生直連",
+        reset: "無限期（以官方公告為準）",
+        card: false,
+        used: "未領取",
+        fallback: "可取代即將到期的 packet.ai Token Factory 跑 DeepSeek V4.1 Flash，直接配 Claude Code / Codex / OpenCode。"
       },
       {
         id: "amd-token-lab",
@@ -782,7 +795,7 @@
         priority: "P2",
         status: "green",
         url: "https://vercel.com/",
-        quota: "Hobby 免費層，每月 100GB 頻寬、Serverless Functions、自動 CI/CD",
+        quota: "Hobby 免費層，每月 100GB 頻寬、Serverless Functions、自動 CI/CD；每團隊另含每月 $5 AI Gateway 額度（支援 Tinsel Alpha 免費測試模型；Fish Audio s3-pro 至 12/31）",
         reset: "每月重置",
         card: false,
         used: "0%",
@@ -795,7 +808,7 @@
         priority: "P3",
         status: "gray",
         url: "https://supabase.com/",
-        quota: "2 個免費專案（500MB PostgreSQL、1GB 儲存空間、5 萬 MAU 認證）",
+        quota: "2 個免費專案（500MB PostgreSQL、1GB 儲存空間、5 萬 MAU 認證）；注意舊版 anon/service_role Key 將於 2027 年初停用，須遷移至 sb_publishable_... 新金鑰",
         reset: "永久免費（7天無請求休眠）",
         card: false,
         used: "未領取",
