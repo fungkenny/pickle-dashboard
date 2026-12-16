@@ -313,21 +313,8 @@
         fallback: "OpenAI 兼容（api.bazaarlink.ai/v1）；免卡 P4 長文本備援。"
       },
       {
-        id: "packet-token-factory",
-        name: "packet.ai Token Factory (後天 12/16 止)",
-        cat: "ai",
-        priority: "P5",
-        status: "yellow",
-        url: "https://dash.packet.ai/serverless",
-        quota: "⚠️ 12/16 結束免費：DeepSeek V4.1 Flash、MiniMax M3.1 Flash、Qwen2.5 1.5B Instruct 全 token $0 將於後天 2026-12-16 屆滿並轉為按 token 計費",
-        reset: "2026-12-16 免費結束",
-        card: false,
-        used: "未領取",
-        fallback: "免卡但僅剩 2 日（12/16 轉付費）；到期後改用 OriginCoder / Vaaya / BazaarLink。"
-      },
-      {
         id: "origincoder",
-        name: "OriginCoder (12/14 新)",
+        name: "OriginCoder (接替 packet.ai)",
         cat: "ai",
         priority: "P5b",
         status: "gray",
@@ -524,12 +511,12 @@
       },
       {
         id: "railway",
-        name: "Railway (Free 升級 $5/月)",
+        name: "Railway ($5/月 + 免費靜態 CDN)",
         cat: "vps",
         priority: "P5",
         status: "gray",
         url: "https://railway.com/",
-        quota: "12/03 重大升級！Free 方案由每月 $1 提升至每月 $5 用量（免綁卡、永不過期，支援 1 專案 3 服務、一鍵 Postgres/Redis、5–10 分鐘無流量休眠）；新帳號另有 30 日 $5 試用額",
+        quota: "12/16 再推 Railway Websites：免費靜態網站託管於 Railway CDN（28 PoPs，Free 方案永不休眠、0 容器計費，單檔 25 MiB / 發布 1 GiB）；容器 Free 方案維持每月 $5（免綁卡、5–10 分鐘休眠）；留意 railway.json/toml 將於 2027-01-01 停用",
         reset: "每月重置",
         card: false,
         used: "未領取",
@@ -591,16 +578,16 @@
       },
       {
         id: "lightning-ai",
-        name: "Lightning AI",
+        name: "Lightning AI (政策收緊)",
         cat: "gpu",
         priority: "P3",
         status: "gray",
         url: "https://lightning.ai/",
-        quota: "規則更新：註冊送 5 Credits＋綁卡再送 25 Credits（共 30 Credits / 12 個月有效；需手機驗證）",
-        reset: "12 個月有效",
+        quota: "12/08 改制：取消免費註冊 GPU 贈金，改為 1 個 24/7 免費 CPU Studio（每 4 小時重啟、50GB 儲存、免卡），GPU 須按量付費",
+        reset: "永久免費 CPU Studio",
         card: false,
         used: "未領取",
-        fallback: "高性價比 GPU 備援；免卡僅 5 Credits，大量算力轉 P1/P2/P4。"
+        fallback: "僅作長期 CPU Studio 備援；免費 GPU 請用 P1 Colab / P2 Kaggle / P4 Modal。"
       },
       {
         id: "modal",
@@ -795,7 +782,7 @@
         priority: "P2",
         status: "green",
         url: "https://vercel.com/",
-        quota: "Hobby 免費層，每月 100GB 頻寬、Serverless Functions、自動 CI/CD；每團隊另含每月 $5 AI Gateway 額度（支援 Tinsel Alpha 免費測試模型；Fish Audio s3-pro 至 12/31）",
+        quota: "Hobby 免費層，每月 100GB 頻寬、Serverless Functions、自動 CI/CD；每團隊另含每月 $5 AI Gateway 額度（Tinsel Alpha 12/15 結束；Muse Ember 1.1 及 Fish Audio s3-pro 至 12/31）",
         reset: "每月重置",
         card: false,
         used: "0%",
