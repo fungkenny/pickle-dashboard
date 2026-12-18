@@ -503,11 +503,11 @@
         priority: "P4",
         status: "gray",
         url: "https://northflank.com/",
-        quota: "開發者免費 Sandbox：每月最高 $20 資源（2 個服務 + 2 個 Job + 1 個 DB，Postgres/Redis），免信用卡",
+        quota: "開發者免費 Sandbox：每月最高 $20 資源（2 個服務 + 2 個 Job + 1 個 DB，Postgres/Redis）；12/15 起改為須綁定有效付款方式",
         reset: "永久免費層",
-        card: false,
+        card: true,
         used: "未領取",
-        fallback: "容器與數據庫混合備援。"
+        fallback: "⚠ 已由免卡改為須綁卡驗證；免卡容器與 DB 備援建議改用 P2 Render 或 P5 Railway。"
       },
       {
         id: "railway",
@@ -546,7 +546,7 @@
         reset: "每月 1 號重置",
         card: true,
         used: "未領取",
-        fallback: "⚠ 注意：綁卡後超出 $5 會自動轉 Pay As You Go 並由第一仙計費；免卡版只限 7 日 $1。"
+        fallback: "⚠ 注意：綁卡後超出 $5 會自動轉為 Developer 方案並按量計費；免卡版只限 7 日 $1。"
       },
 
       // GPU Compute
@@ -676,7 +676,7 @@
         priority: "P5",
         status: "gray",
         url: "https://elevenlabs.io/",
-        quota: "免費層每月 10,000 字元（約 10–15 分鐘高品質語音），不含商用授權與即時聲音複製",
+        quota: "免費層每月 10,000 字元（約 10–15 分鐘高品質語音），現已涵蓋音樂、圖像及 3 個自訂音色槽（免綁卡，僅限個人非商用）",
         reset: "每月循環重置",
         card: false,
         used: "未領取",
