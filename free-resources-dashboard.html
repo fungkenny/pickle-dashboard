@@ -267,7 +267,7 @@
         priority: "P1",
         status: "green",
         url: "https://aistudio.google.com/",
-        quota: "12/23 更新：免費層涵蓋 Gemini Helium（12/23 新加）、Gemini 4 Live（含 Search grounding）、Gemini 4 Hydrogen、3.8/3.6/3 Flash、3.5/3.1 Flash-Lite、Gemma 4、Gemini Decision 1 及 3.5 Transcribe（4 Carbon/Neon/Argon 僅限付費）",
+        quota: "12/25 更新：免費層涵蓋 Gemini Helium（12/23 新加）、Gemini 4 Hydrogen、3.8/3.6/3 Flash、3.5/3.1/2.5 Flash-Lite、Gemma 4、Gemini Decision 1 及 3.5 Transcribe（4 Carbon/Neon/Argon 僅限付費；12/25 核實免費層不含 Google Search grounding）",
         reset: "每日重置",
         card: false,
         used: "0%",
@@ -358,7 +358,7 @@
         priority: "P8",
         status: "green",
         url: "https://openrouter.ai/",
-        quota: ":free 開源模型池（12/23 新增 Z.ai GLM 5.3:free；12/24 新增 Inworld TTS-2 / TTS-2 Flash / STT-1.5 免費語音端點；12/21 新增 INTELLECT-4:free；另含 nemotron-3-ultra-550b-a55b:free 1M、ernie-5.5-flash-preview:free 1M、gemma-4-31b-it:free 262K；20 RPM / 每日 50 次，買 10+ credits 升至 1,000 次/日）",
+        quota: ":free 開源模型池（12/26 核實共 15 條免費路由＝13 款實質模型＋2 條 alias：含 Z.ai GLM 5.3:free、INTELLECT-4:free、particle-ai/particle-1:free、scaledown/toolcall:free、nemotron-3.5-super-vl:free、nemotron-3-ultra-550b-a55b:free 1M、gemma-4-31b-it:free 及 Inworld TTS-2 / TTS-2 Flash / STT-1.5 語音端點；20 RPM / 每日 50 次，買 10+ credits 升至 1,000 次/日）",
         reset: "每日重置",
         card: false,
         used: "0%",
@@ -441,6 +441,19 @@
         card: false,
         used: "未領取",
         fallback: "OpenAI 兼容（vaaya.ai/api/llm/v1）；接替 Groq 縮額後嘅免卡備援。"
+      },
+      {
+        id: "dl-new",
+        name: "dl.new DeepSeek V4.1 (12/26 新收錄)",
+        cat: "ai",
+        priority: "P15",
+        status: "gray",
+        url: "https://dl.new/",
+        quota: "免綁卡 GitHub 登入：每週 1,000 萬免費 DeepSeek V4.1 Flash tokens（逢週一 00:00 UTC 重置；按 95.5% cache 計約 100–130 次 agent 請求，60+ tok/s）",
+        reset: "每週一 00:00 UTC",
+        card: false,
+        used: "未領取",
+        fallback: "低頻 Coding Agent／DeepSeek V4.1 週度備援；只免費 V4.1 Flash。"
       },
       {
         id: "mistral-github-retired",
@@ -760,6 +773,19 @@
         used: "未領取",
         fallback: "少數免費層已包商用授權嘅高質 TTS；用盡即暫停唔會亂扣費。"
       },
+      {
+        id: "rime-ai",
+        name: "Rime AI (12/26 新收錄)",
+        cat: "tts",
+        priority: "P12",
+        status: "gray",
+        url: "https://rime.ai/",
+        quota: "免卡每月 $50 免費語音額度（12/26 實測：Mist v3 約 1,000 分鐘／Coda v2 約 625 分鐘／Prism 約 50 分鐘；免費單價較付費高，餘額不結轉）",
+        reset: "每月重置（不結轉）",
+        card: false,
+        used: "未領取",
+        fallback: "高質英文對話／低延遲 Voice Agent TTS 主力免費備援。"
+      },
 
       // Web / DB
       {
@@ -782,7 +808,7 @@
         priority: "P2",
         status: "green",
         url: "https://vercel.com/",
-        quota: "Hobby 免費層，每月 100GB 頻寬、Serverless Functions、自動 CI/CD；每團隊另含每月 $5 AI Gateway 額度（12/21 新增 LangChain raven-1 限時免費至 12/31；Fish Audio s3-pro 至 12/31；Muse Ember 1.1 已於 12/18 結束免費）",
+        quota: "Hobby 免費層，每月 100GB 頻寬、Serverless Functions、自動 CI/CD；每團隊另含每月 $5 AI Gateway 額度（12/26 核實 5 條 $0 路由：nemotron-3.5-lightning-free、recursive/flint-v1.1、reflection/beam-contributor、scaledown/toolcall、stealth/glyph-cluster；raven-1 與 Fish Audio s3-pro 至 12/31）",
         reset: "每月重置",
         card: false,
         used: "0%",
@@ -808,7 +834,7 @@
         priority: "P4",
         status: "gray",
         url: "https://neon.tech/",
-        quota: "11/22 核實擴容：免費層 100 個專案（各 1GB／100 CU-hr/月，總計 20GB），5 分鐘閒置休眠；另設免登入 Claimable 臨時 DB",
+        quota: "12/25 更新：免費層 100 個專案（各 1GB／100 CU-hr/月，總計 20GB，5 分鐘閒置休眠），並新增不限團隊成員、Auth 登入、Functions 及內置 AI Gateway；另設免登入 Claimable 臨時 DB",
         reset: "永久免費層",
         card: false,
         used: "未領取",
