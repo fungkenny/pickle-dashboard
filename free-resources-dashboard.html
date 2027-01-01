@@ -676,11 +676,24 @@
         priority: "P4",
         status: "gray",
         url: "https://fish.audio/blog/fish-audio-s3-pro/",
-        quota: "12/02 新發布 S3 Pro！API 設 model: s3-pro-free 免費試用（~40ms 首音延遲、68 語言、Instant 聲音複製）；另 Vercel AI Gateway 至 12/31 免費提供 s3-pro 及 Transcribe 2 Pro STT，OpenRouter 亦上架 fish-audio/s3-pro:free",
+        quota: "常駐免費檔（2027-01-01 覆核）：API header 設 model: s3-pro-free（不帶 latency 欄位）享 68 語言＋Instant 聲音複製免費開發/非即時試用（免費層另列 8,000 credits/月）。註：Vercel AI Gateway 嘅 s3-pro／Transcribe 2 Pro 限免已於 12/31 結束，僅餘較慢嘅 s3-pro-free 端點。",
         reset: "每月重置 / 非即時免費",
         card: false,
         used: "未領取",
         fallback: "聲音複製與精品粵語首選；點數用完切換至 P5 ElevenLabs。"
+      },
+      {
+        id: "gradium",
+        name: "Gradium（TTS / STT 新）",
+        cat: "tts",
+        priority: "P13",
+        status: "gray",
+        url: "https://gradium.ai/",
+        quota: "2027-01-01 新收錄：免費方案 $0/月送 20,000 credits/月，涵蓋 Text-to-Speech、Speech-to-Text 及 Voice Design（非商用，商用須升付費方案）。",
+        reset: "每月重置",
+        card: false,
+        used: "未領取",
+        fallback: "TTS/STT/音色設計多合一免費備援；粵語仍優先用 P1 Edge TTS / P4 Fish Audio。"
       },
       {
         id: "elevenlabs",
@@ -802,13 +815,26 @@
         fallback: "前端與邊緣運算絕對主力；若需 Node.js SSR 轉 P2 Vercel。"
       },
       {
+        id: "experiential-labs",
+        name: "Experiential Labs（1M/日 新）",
+        cat: "ai",
+        priority: "P16",
+        status: "gray",
+        url: "https://experientiallabs.ai/",
+        quota: "2027-01-01 新收錄：免費方案每日 1,000,000 免費 tokens（1M TPD），跨核心模型共用（免綁卡，條款以官網為準）。",
+        reset: "每日重置",
+        card: false,
+        used: "未領取",
+        fallback: "大額每日免費 tokens 備援；可搭配 dl.new（每週 1,000 萬 DeepSeek V4.1）輪換使用。"
+      },
+      {
         id: "vercel",
         name: "Vercel",
         cat: "web",
         priority: "P2",
         status: "green",
         url: "https://vercel.com/",
-        quota: "Hobby 免費層，每月 100GB 頻寬、Serverless Functions、自動 CI/CD；每團隊另含每月 $5 AI Gateway 額度（12/26 核實 5 條 $0 路由：nemotron-3.5-lightning-free、recursive/flint-v1.1、reflection/beam-contributor、scaledown/toolcall、stealth/glyph-cluster；raven-1 與 Fish Audio s3-pro 至 12/31）",
+        quota: "Hobby 免費層，每月 100GB 頻寬、Serverless Functions、自動 CI/CD；每團隊含每月 $5 AI Gateway 額度（注意：買 Credits 會永久離開免費層；raven-1 與 Fish Audio s3-pro／Transcribe 2 Pro 限免已於 2026-12-31 結束，僅餘 s3-pro-free 等 $0 路由）",
         reset: "每月重置",
         card: false,
         used: "0%",
