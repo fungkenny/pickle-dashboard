@@ -502,7 +502,7 @@
     <div class="hero-top">
       <div>
         <div class="hero-title">🏷️ 香港優惠速遞 Dashboard</div>
-        <div class="hero-sub">最後掃描：2027-01-01（HKT）｜每日 09:30 更新</div>
+        <div class="hero-sub">最後掃描：2027-01-02（HKT）｜每日 09:30 更新</div>
       </div>
       <div class="live-pill"><span class="live-dot"></span>自動監察中</div>
     </div>
@@ -593,6 +593,136 @@
 
     const DEFAULT_DEALS = [
       {
+        id: "foodpanda-jan27-deal",
+        cat: "food",
+        merchant: "foodpanda 香港 1 月碼",
+        title: "PANDADEAL 外送滿 $150 減 $60（PRO 滿 $200 減 $80）｜新客 FP120",
+        desc: "1 月新陣容涵蓋瑞幸咖啡、大家樂、添好運等指定商戶；新客戶首單滿 $120 輸 FP120 享 4 折、首張自取滿 $50 輸 PU50 半價；pandamart/生活百貨非 PRO 滿 $240 7 折、PRO 滿 $200 6 折（減上限 $80）。",
+        code: "PANDADEAL",
+        condition: "指定商戶／指定客戶適用，額滿即止",
+        expires: "2027/01/30 止",
+        urgent: false,
+        url: "https://ufood.com.hk/restaurant/news/detail/20039667/",
+        userState: "active"
+      },
+      {
+        id: "keeta-payme-jan27",
+        cat: "food",
+        merchant: "Keeta × PayMe（1 月）",
+        title: "最高減 $190：PAYME20 減 $20｜週末滿 $220 減 $12｜自取減 $10",
+        desc: "1/1–31 用 PayMe 付款：滿 $170 輸 PAYME20 減 $20（限用 2 次）；逢週六日滿 $220 即減 $12（今日適用）；首次自取輸 PICKUP10 減 $10；新客滿 $100 輸 PAYME40OFF 6 折（減高達 $120）。",
+        code: "PAYME20",
+        condition: "限領券當日用 PayMe 付款（不含銀聯/Apple Pay）",
+        expires: "2027/01/31 止（今日週六適用）",
+        urgent: false,
+        url: "https://paymeapi.notey.com/post/22203742/four-great-deals-to-save-at-keeta.html",
+        userState: "active"
+      },
+      {
+        id: "tripcom-hsbc-jan05",
+        cat: "travel",
+        merchant: "Trip.com × 滙豐卡（1/5 開搶）",
+        title: "逢週二 10:00 放額：酒店滿 $1,000 減 $250 (HSBC250H)｜滿 $2,500 減 $300",
+        desc: "1/5 起至 2/12 逢週二 10:00 更新名額（每週各 200／1,000 個），入住期至 8/31（適用札幌雪祭行程），不適用套票；另設全年碼 HSBC27H 酒店 94–92 折。",
+        code: "HSBC250H",
+        condition: "逢週二 10:00 搶額，每帳戶限用 2 次",
+        expires: "2027/02/12 止（1/5 週二開搶）",
+        urgent: false,
+        url: "https://www.hktvnews.com/trip-com-klook-kkday-promo-codes-december-2026-tested/",
+        userState: "active"
+      },
+      {
+        id: "tripcom-citi-jan27",
+        cat: "travel",
+        merchant: "Trip.com × Citi 卡（1 月碼）",
+        title: "Citi Prestige 酒店減 $500 (CITIPH01)｜一般 Citi 酒店/機票減 $180",
+        desc: "1 月碼至 1/31：Citi Prestige 酒店/機票滿 $2,500 減 $500（CITIPH01／CITIPF01，每月 80 名額）；一般 Citi 卡酒店滿 $1,200 減 $180（CITI27H01）、機票滿 $1,800 減 $180（CITI27F01）。",
+        code: "CITIPH01",
+        condition: "入住/出發至 2027/06/30，名額先到先得",
+        expires: "2027/01/31 止",
+        urgent: false,
+        url: "https://www.hktvnews.com/trip-com-klook-kkday-promo-codes-december-2026-tested/",
+        userState: "active"
+      },
+      {
+        id: "wellcome-weekly-jan07",
+        cat: "shopping",
+        merchant: "惠康超級市場",
+        title: "買佳能滿 $108 送 2kg 香米＋12 卷紙巾（總值 $92）｜Tempo 2 件 $36",
+        desc: "1/1–7「今期堅係正」：買全線佳能 2 件 85 折，滿 $108 送金象米 1kg×2 及倩絲紙巾 12 卷；Tempo Tamagotchi 迷你紙巾 $36/2 件、卡樂B 宅卡B $60/3 件。",
+        code: "",
+        condition: "單一發票計算，贈品送完即止",
+        expires: "2027/01/07 止",
+        urgent: false,
+        url: "https://jetsostation.com/wellcome-discount-20270102/",
+        userState: "active"
+      },
+      {
+        id: "kaibo-weekly-jan07",
+        cat: "shopping",
+        merchant: "佳宝食品超級市場",
+        title: "週週佳驚喜：米飯糧油醬料及飲品限時特價",
+        desc: "2027 年首期「週週佳驚喜」（1/1–7），涵蓋白米、糧油、調味醬料及飲品多款日用品特價。",
+        code: "",
+        condition: "以門市現場標籤及供應為準",
+        expires: "2027/01/07 止",
+        urgent: false,
+        url: "https://www.businesstimes.com.hk/articles/368828/",
+        userState: "active"
+      },
+      {
+        id: "fortress-warm-jan07",
+        cat: "shopping",
+        merchant: "豐澤網店 Fortress",
+        title: "轉冷限定：暖爐／浴室寶／暖風機低至 45 折",
+        desc: "豐澤網店精選保暖家電（暖爐、浴室寶、暖風機等）限時低至 45 折，配合今明兩日轉冷天氣。",
+        code: "",
+        condition: "限豐澤網店，售完即止",
+        expires: "2027/01/07 止",
+        urgent: false,
+        url: "https://inews.hket.com/article/3364057/",
+        userState: "active"
+      },
+      {
+        id: "pizzahut-mk-jan10",
+        cat: "dining",
+        merchant: "Pizza Hut × 24/7 FITNESS（@jetso.today）",
+        title: "1/10 旺角完成指定健身任務免費派一人餐",
+        desc: "1 月 10 日旺角活動：轉動必勝批造型輪盤並於教練指導下完成指定動作（如弓箭步等），即可免費獲贈全新「GYM 寶滋味一人餐」一份。",
+        code: "",
+        condition: "現場名額有限，先到先得",
+        expires: "2027/01/10 止",
+        urgent: false,
+        url: "https://www.threads.com/@jetso.today",
+        userState: "active"
+      },
+      {
+        id: "yvesrocher-free-feb28",
+        cat: "shopping",
+        merchant: "Yves Rocher（@jetso.today）",
+        title: "網上登記免費換防脫洗髮體驗裝＋200ml 沐浴露",
+        desc: "即日起至 2/28 網上登記後，可到 Yves Rocher 分店免費換領全新防脫育髮洗髮體驗裝及精選 200ml 沐浴露。",
+        code: "",
+        condition: "須預先網上登記，先到先得送完即止",
+        expires: "2027/02/28 止",
+        urgent: false,
+        url: "https://www.threads.com/@jetso.today",
+        userState: "active"
+      },
+      {
+        id: "kwai-chung-flower-jan11",
+        cat: "shopping",
+        merchant: "葵涌石籬花店（@jetso.today）",
+        title: "1/5–11 Follow IG/FB 並 Share 帖文免費送花束",
+        desc: "地點：葵涌石籬屏麗徑 3–21 號葵豐樓地下 A1 舖。Follow 官方 IG/FB 並 Share 帖文，到店出示即可免費領取花束一束。",
+        code: "",
+        condition: "數量有限，先到先得，換完即止",
+        expires: "2027/01/11 止",
+        urgent: false,
+        url: "https://www.threads.com/@jetso.today",
+        userState: "active"
+      },
+      {
         id: "cdc-ny-jan12",
         cat: "dining",
         merchant: "大家樂 Club 100",
@@ -613,8 +743,8 @@
         desc: "1/1–3 經南記網上平台落單，結帳輸入優惠碼全單 9 折。",
         code: "HAPPY10",
         condition: "限網上平台堂食／外賣自取",
-        expires: "2027/01/03 止",
-        urgent: false,
+        expires: "明日 1/3 止",
+        urgent: true,
         url: "https://wealth.hket.com/article/4248900/",
         userState: "active"
       },
@@ -626,7 +756,7 @@
         desc: "1/1–2 惠康／Market Place／yuu 網購送貨上門滿 $888 享 88 折（須活動頁領券），完成訂單後 14 日內再送 4×$50 券（滿 $600 用）。",
         code: "",
         condition: "限送貨上門，除外貨品以官網為準",
-        expires: "2027/01/02 止",
+        expires: "今日 1/2 最後",
         urgent: true,
         url: "https://www.dotdotnews.com/a/202612/31/AP6b3628cee4b0769bc1d217a2.html",
         userState: "active"
@@ -639,22 +769,9 @@
         desc: "12/31–1/3 會員憑卡／指定 AEON 信用卡享照價 95 折，同期 Living Plaza 及 Daiso Japan 買 4 送 1；網店同步推賀歲福祿壽組合。",
         code: "",
         condition: "須用 AEON 會員卡或指定 AEON 卡",
-        expires: "2027/01/03 止",
-        urgent: false,
-        url: "https://www.dotdotnews.com/a/202612/31/AP6b3628cee4b0769bc1d217a2.html",
-        userState: "active"
-      },
-      {
-        id: "dsgroc-5dollar-jan01",
-        cat: "shopping",
-        merchant: "大生生活超市",
-        title: "今日 12:00 開搶無門檻 $5 電子現金券",
-        desc: "1/1 中午 12:00 開搶，無最低消費門檻直接扣減 $5，買任何貨品適用。",
-        code: "",
-        condition: "名額有限，先到先得",
-        expires: "今日 1/1 搶完即止",
+        expires: "明日 1/3 止",
         urgent: true,
-        url: "https://www.businesstimes.com.hk/articles/368828/",
+        url: "https://www.dotdotnews.com/a/202612/31/AP6b3628cee4b0769bc1d217a2.html",
         userState: "active"
       },
       {
@@ -678,7 +795,7 @@
         desc: "即日起至 1/3：樂園門票及交通無門檻 72 折（上限減 $128）；酒店或美食滿 $1,000 減 $128（酒店碼 KK12PM128H）；一日遊滿 $650 減 $90。",
         code: "KK12PM128H",
         condition: "須經活動頁以 PayMe 付款，適用至 3/31 出發",
-        expires: "2027/01/03 止",
+        expires: "明日 1/3 23:59 止",
         urgent: true,
         url: "https://pickcardrebate.com/coupons",
         userState: "active"
@@ -736,19 +853,6 @@
         userState: "active"
       },
       {
-        id: "friendship-tsingyi-jan01",
-        cat: "food",
-        merchant: "Friendship Market",
-        title: "青衣城新店免費送 5 款飲品任揀",
-        desc: "@jetso.today：即日起至 1/1 於青衣城 2 期 1 樓 188 號舖影相打卡上傳 IG/FB 並標記，即可免費換蜂蜜秋月雪梨水／港式奶茶／拿鐵等 1 杯。",
-        code: "",
-        condition: "數量有限，先到先得，送完即止",
-        expires: "今日 1/1 止",
-        urgent: true,
-        url: "https://www.threads.com/@jetso.today",
-        userState: "active"
-      },
-      {
         id: "ysl-harbourcity-jan19",
         cat: "shopping",
         merchant: "YSL Beauty",
@@ -778,37 +882,24 @@
         id: "mcd-adb-jan01",
         cat: "dining",
         merchant: "麥當勞 × PayMe",
-        title: "1/1 全日早餐朱古力熱香餅 $36/$43＋1/2–10 麥麥勁賞",
-        desc: "1/1 全日供應 $36 鴛鴦熱香餅餐／$43 板燒雞腿珍寶餐，11:00 後 $10 脆薯餅；1/2–10 App 連續 9 日優惠（1/4 $10 九件麥樂雞等）；1/1–10 PayMe 搶滿 $40 減 $4 券。",
+        title: "麥麥勁賞開跑：今日 1/2–3 $10 香芋批／麥旋風｜1/4 $10 九件麥樂雞",
+        desc: "1/2–10 麥當勞 App 每日 11:00 後輪流勁賞：1/2–3 $10 兩件香芋批或聰明豆麥旋風、1/4 $10 九件麥樂雞、1/5–8 $20–$25 飽/雞配中汽水；1/1–10 PayMe 搶滿 $40 減 $4 券。",
         code: "",
         condition: "PayMe 券領後即日滿 $40 使用；部分特殊分店除外",
-        expires: "2027/01/10 止（今日全日早餐）",
+        expires: "2027/01/10 止（今日 $10 批/麥旋風）",
         urgent: true,
         url: "https://www.mcdonalds.com.hk/press-release/adb-2027/",
-        userState: "active"
-      },
-      {
-        id: "pns-55th-jan01",
-        cat: "shopping",
-        merchant: "百佳 55 周年元旦賞",
-        title: "1/1 門市滿 $150 88 折＋AlipayHK 折後滿 $550 減 $55",
-        desc: "元旦一日限定！門市滿 $150 全單 88 折（折扣無上限），PNS 網購滿 $888 輸入 HAPPY55 同享 88 折；門市掃碼領 AlipayHK 券折後滿 $550 再減 $55。",
-        code: "HAPPY55",
-        condition: "AlipayHK 減 $55 限香港門市每人 1 次",
-        expires: "今日 1/1 一日限定",
-        urgent: true,
-        url: "https://ufood.com.hk/restaurant/news/detail/20126661/",
         userState: "active"
       },
       {
         id: "kkday-ny-jan01",
         cat: "travel",
         merchant: "KKday 元旦開搶",
-        title: "1/1 00:00 日本 85 折 / 台灣 8 折 / 10:00 海外 5 折",
-        desc: "1/1–3 午夜開搶：日本滿 $500 85 折（上限減 $120）KK27JP；台灣滿 $300 8 折 KK27TW；海外 88 折 KK27TRIP。週五 1/1 10:00 海外 5 折 KKDCD50（上限減 $80）。",
-        code: "KK27JP",
+        title: "今日 1/2 韓國 KK27KR／東南亞 KK27SEA 85 折｜日本 KK27JP 85 折",
+        desc: "1/2 00:00 新開韓國 KK27KR／東南亞 KK27SEA（滿 $300 85 折上限減 $50）；同步有效日本 KK27JP 85 折（減 $120）、台灣 KK27TW 8 折、海外 KK27TRIP 88 折。明日 1/3 00:00 開搶澳紐 KK27OC／歐美加 KK27EUNA。",
+        code: "KK27SEA",
         condition: "港澳會員適用，每單限用一碼，設名額",
-        expires: "2027/01/03 止（今日 10:00 5 折）",
+        expires: "明日 1/3 23:59 止（今日韓/SEA 85 折）",
         urgent: true,
         url: "https://konggokhk.com/kkday-hong-kong-new-year-travel-promo-codes/",
         userState: "active"
@@ -902,19 +993,6 @@
         expires: "冬日推廣期內",
         urgent: false,
         url: "https://www.jetsotoday.com/mcdonalds-app-20261231/",
-        userState: "active"
-      },
-      {
-        id: "klook-xmas-buffet-dec",
-        cat: "dining",
-        merchant: "Klook 聖誕早鳥自助餐（12 間酒店）",
-        title: "逸東 The Astor $531 起（64 折）｜帝苑 $591｜嘉里 $691｜香格里拉買二送一",
-        desc: "Klook 早鳥聖誕自助餐：逸東 The Astor $531 起、帝苑雅苑座 $591、海逸君綽 $652、美麗華 Yamm $662、九龍香格里拉買二送一 $2,042/3 位。",
-        code: "",
-        condition: "價格以 Klook 預訂頁實時顯示為準",
-        expires: "12 月推廣期內",
-        urgent: false,
-        url: "https://www.klook.com/zh-HK/",
         userState: "active"
       },
       {
@@ -1051,12 +1129,12 @@
         id: "hangseng-enjoy-23",
         cat: "shopping",
         merchant: "惠康 / Market Place × 恒生 enJoy 卡",
-        title: "下次 1/3（每月 3/13/23 號）單一簽賬滿 $100 享 92 折",
+        title: "明日 1/3（每月 3/13/23 號）單一簽賬滿 $100 享 92 折",
         desc: "每月 3、13、23 號於惠康、Market Place、3hreesixty 等指定商戶單一簽賬滿 $100 享 92 折，平日享 3x yuu 積分。",
         code: "",
         condition: "須以已綁定 yuu 之恒生 enJoy 卡付款",
-        expires: "下次 1/3",
-        urgent: false,
+        expires: "明日 1/3（逢 3/13/23）",
+        urgent: true,
         url: "https://www.wellcome.com.hk/",
         userState: "active"
       },
@@ -1159,8 +1237,8 @@
         desc: "Follow 官方帳號免費拍人生四格（最多 2 次），於社交平台打卡分享再送 $25 咖啡券及精選朱古力（旺角西洋菜南街 70 號地下 D3 出口）。",
         code: "",
         condition: "數量有限，送完即止",
-        expires: "2027/01/03 止",
-        urgent: false,
+        expires: "明日 1/3 止",
+        urgent: true,
         url: "https://www.threads.com/@jetso.today",
         userState: "active"
       },
@@ -1175,19 +1253,6 @@
         expires: "下次 1/7（逢週四）",
         urgent: false,
         url: "https://www.hktvmall.com/",
-        userState: "active"
-      },
-      {
-        id: "tamjai-party-dec18",
-        cat: "food",
-        merchant: "譚仔三哥米線",
-        title: "開 Party 外賣滿 $100 享 85 折（App 優惠券）",
-        desc: "12/18–21 及 12/23–1/1 於譚仔三哥 App 領取優惠券，外賣滿 $100 享 85 折。",
-        code: "",
-        condition: "須使用 App 優惠券，不適用於 12/22",
-        expires: "今日 1/1 止",
-        urgent: true,
-        url: "https://www.tjsamgor.com/",
         userState: "active"
       },
       {
@@ -1230,19 +1295,6 @@
         userState: "active"
       },
       {
-        id: "kkday-xmasop50-dec25",
-        cat: "travel",
-        merchant: "KKday 海洋公園／迪士尼快閃",
-        title: "今日 12/25 10:00 開搶！海洋公園除夕夜場半價約 $108 起 (XMASOP50)｜迪士尼 78 折",
-        desc: "12/25 10:00 開搶指定海洋公園 12/31 除夕夜場票（15:00–22:00）輸 XMASOP50 享半價約 $108 起；另有香港迪士尼指定門票低至 78 折。",
-        code: "XMASOP50",
-        condition: "名額有限，先到先得；以開售結帳頁為準",
-        expires: "額滿即止",
-        urgent: true,
-        url: "https://konggokhk.com/kkday_promo_code_hk/",
-        userState: "active"
-      },
-      {
         id: "jollibee-app-welcome",
         cat: "dining",
         merchant: "Jollibee 快樂蜂 HK App",
@@ -1256,32 +1308,6 @@
         userState: "active"
       },
       {
-        id: "mcd-alipay-bigmac-dec31",
-        cat: "dining",
-        merchant: "麥當勞 × AlipayHK / 支付寶",
-        title: "巨無霸®套餐買一送一！$44.5 兩份（平均 $22.25／份）",
-        desc: "透過 AlipayHK、支付寶或 Alipay+ 於香港麥當勞或全港 6,000+ 參與商戶掃指定活動二維碼，即可解鎖巨無霸套餐買一送一優惠券。",
-        code: "",
-        condition: "名額有限，先到先得，受商戶條款約束",
-        expires: "名額有限，送完即止",
-        urgent: true,
-        url: "https://www.jetsotoday.com/mcdonalds-alipay-20261231/",
-        userState: "active"
-      },
-      {
-        id: "wingnin-noodle-jan01",
-        cat: "dining",
-        merchant: "永年士多 App 會員",
-        title: "18:00 起招牌食神麵連飲品第 2 份半價（至 12/30）｜12/30–1/1 大碗麵 BOGO",
-        desc: "下載永年 App 領券（堂食／外賣適用）：即日至 12/30 晚上 6 時起食神麵連飲品第 2 份半價；12/30–1/1 金牌大碗麵連飲品買一送一（平均 $39/碗）。",
-        code: "",
-        condition: "限永年 App 會員，晚上 6 時起使用",
-        expires: "今日 1/1 最後（18:00 後 BOGO）",
-        urgent: true,
-        url: "https://www.jetsotoday.com/wingninnoodle-20270101/",
-        userState: "active"
-      },
-      {
         id: "airside-schweppes-jan03",
         cat: "food",
         merchant: "啟德 AIRSIDE 聖誕市集（@jetso.today）",
@@ -1289,8 +1315,8 @@
         desc: "地下露天廣場 12:00–20:00 聖誕市集設有 Schweppes® Taste Bar 流動品味吧，可免費領取全新口味特調汽水，同場 Pixar 遊樂園打卡。",
         code: "",
         condition: "免費入場；數量有限，派完即止",
-        expires: "2027/01/03 止",
-        urgent: false,
+        expires: "明日 1/3 止",
+        urgent: true,
         url: "https://www.jetsotoday.com/airside-schweppes-20270103/",
         userState: "active"
       },
@@ -1334,19 +1360,6 @@
         userState: "active"
       },
       {
-        id: "uny-apita-daifuku-jan01",
-        cat: "food",
-        merchant: "UNY / APITA（@jetso.today）",
-        title: "元旦 1/1 免費派日本大福餅（4 分店指定時段）",
-        desc: "1 月 1 日免費派發：UNY 元朗 10:00、樂富 10:15、將軍澳 16:30；太古城中心二期 APITA 13:30。",
-        code: "",
-        condition: "數量有限，先到先得，派完即止",
-        expires: "今日 1/1 止",
-        urgent: true,
-        url: "https://www.threads.com/@jetso.today",
-        userState: "active"
-      },
-      {
         id: "yata-payme-dec21",
         cat: "shopping",
         merchant: "一田 YATA × PayMe",
@@ -1371,7 +1384,7 @@
         urgent: false,
         url: "https://www.threads.com/@jetso.today",
         userState: "active"
-      },
+      }
     ];
 
     let state = {
